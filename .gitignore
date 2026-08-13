@@ -1,0 +1,25 @@
+# Data never goes in the repo
+data/
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.fa
+*.fasta
+*.fa.gz
+*.dict
+
+# Environments and caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db

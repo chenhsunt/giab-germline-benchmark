@@ -1,0 +1,17 @@
+name: bioinfo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - samtools
+  - bcftools
+  - bedtools
+  - pysam
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scipy
+  - jupyterlab
+prefix: /home/voyager35/miniforge3/envs/bioinfo
